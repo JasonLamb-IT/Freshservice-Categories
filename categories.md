@@ -1,3 +1,4 @@
+```
 Hardware
 	Laptop
 	Desktop
@@ -116,3 +117,4 @@ Other
 Legal - Contract Review
 Legal - MSA Negotiation
 Legal - General Inquiry
+```
